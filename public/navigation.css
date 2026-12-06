@@ -39,6 +39,17 @@ body {
     text-decoration: none;
 }
 
+.company-logo {
+    display: block;
+    width: 3rem;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.company-name:hover .company-logo {
+    opacity: 0.72;
+}
+
 .site-nav {
     display: flex;
     flex-wrap: wrap;
