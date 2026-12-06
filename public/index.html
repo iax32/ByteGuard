@@ -6,8 +6,10 @@
     <title>ByteGuard</title>
     <link rel="stylesheet" href="navigation.css">
     <link rel="stylesheet" href="home.css">
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
     <header class="page-header">
         <a class="company-name" href="index.html">
             <img class="company-logo" src="assets/images/byteguard-logo.svg" alt="ByteGuard" width="185" height="35">
@@ -15,40 +17,80 @@
         <nav class="site-nav" aria-label="Hauptnavigation">
             <a href="index.html" aria-current="page">Übersicht</a>
             <a href="services.html">Leistungen</a>
+            <a href="preise.html">Preise</a>
             <a href="about.html">Über uns</a>
             <a href="contact.html">Kontakt</a>
+            <a href="warenkorb.html">Warenkorb</a>
         </nav>
     </header>
-    <main>
+    <main id="main">
         <section class="hero">
             <div class="hero-copy">
+                <img class="hero-logo" src="assets/images/byteguard-logo.svg" alt="ByteGuard" width="216" height="41">
                 <h1>Anti-Cheat für dein Windows-Spiel</h1>
-                <p>ByteGuard verbindet Schutz auf Kernel-Ebene, Prüfungen der Spielintegrität und serverseitige Kontrollen. Für Indie-Teams und Videospielstudios.</p>
+                <p>ByteGuard prüft den Spielclient und unterstützt Kontrollen auf dem Server. Das Angebot richtet sich an Indie-Teams und Studios mit Windows-Spielen.</p>
                 <div class="hero-actions">
-                    <a class="hero-link hero-link-primary" href="services.html">Leistungen ansehen</a>
+                    <a class="hero-link hero-link-primary" href="preise.html">Pakete vergleichen</a>
                     <a class="hero-link" href="contact.html">Integration anfragen</a>
                 </div>
             </div>
-            <div class="hero-art">
-                <img class="hero-image" src="assets/images/byteguard-hero.png"
-                     alt="Ein Monitor mit einem Retro-Shooter ist über einen Chip mit 0xB7-Logo mit einem Spielserver verbunden."
-                     width="1536" height="1024" fetchpriority="high">
-            </div>
+            <img class="hero-image" src="assets/images/byteguard-memory-cells.png"
+                 alt="Acht Speicherzellen stellen 0xB7 als helle und dunkle Bits dar."
+                 width="1536" height="1024" fetchpriority="high">
         </section>
-        <section class="studio-strip" aria-labelledby="studio-title">
-            <h2 id="studio-title">Beispielstudios</h2>
-            <p>Fiktive Studios im ByteGuard-Demo-Shop</p>
-            <ul class="studio-list">
-                <li class="studio-pixel">PIXELWERK</li>
-                <li class="studio-nord">Nordsignal</li>
-                <li class="studio-null">NULLTAKT</li>
-                <li class="studio-match">Matchform</li>
-                <li class="studio-circuit">Circuit Vale</li>
-                <li class="studio-kanten">KANTENWERK</li>
-                <li class="studio-rift">Rift Relay</li>
-                <li class="studio-level">LEVELPUNKT</li>
+        <section class="home-section" aria-labelledby="platform-title">
+            <h2 id="platform-title">Was ByteGuard prüft</h2>
+            <div class="capability-grid">
+                <article class="capability">
+                    <svg class="capability-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 11h2l2-3 2 6 2-3h2"/></svg>
+                    <h3>Windows-Schutz</h3>
+                    <p>Schutz auf Kernel-Ebene für den Windows-Spielclient.</p>
+                </article>
+                <article class="capability">
+                    <svg class="capability-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4m-8 0H4v-4m4-4 3 3 5-6"/></svg>
+                    <h3>Spielintegrität</h3>
+                    <p>Prüft, ob der Spielclient verändert wurde.</p>
+                </article>
+                <article class="capability">
+                    <svg class="capability-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h1m-1 10h1m7-10h3m-3 10h3"/></svg>
+                    <h3>Serverseitige Prüfungen</h3>
+                    <p>Der Server kann prüfen, ob eine Aktion zu den Spielregeln passt.</p>
+                </article>
+                <article class="capability">
+                    <svg class="capability-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 8V4m8 4V4M6 8h12v3a6 6 0 0 1-12 0V8Zm6 9v4m-3 0h6"/></svg>
+                    <h3>Engine-Integration</h3>
+                    <p>Für Unreal Engine, Unity, Godot und GameMaker. Eigene Engines auf Anfrage.</p>
+                </article>
+            </div>
+            <ul class="engine-list" aria-label="Unterstützte Game Engines">
+                    <li><span>GameMaker</span></li>
+                    <li><span>Unreal Engine</span></li>
+                    <li><span>Godot Engine</span></li>
+                    <li><span>Unity</span></li>
             </ul>
         </section>
+
+        <section class="home-section studio-offer" aria-labelledby="offer-title">
+            <div class="offer-copy">
+                <h2 id="offer-title">Für einzelne Spiele und ganze Studios</h2>
+                <p>Du kannst ein Paket für ein einzelnes Spiel oder für mehrere Spiele wählen. Nutzt ihr eine eigene Engine oder braucht ihr zusätzliche Prüfungen? Dann könnt ihr eine eigene Integration anfragen.</p>
+                <a class="hero-link hero-link-primary" href="contact.html">Kontakt</a>
+            </div>
+            <img class="hero-image" src="assets/images/byteguard-studio-network.png"
+                 alt="Ein Netz aus blauen und violetten Lichtpunkten verdichtet sich von links nach rechts."
+                 width="1536" height="1024" loading="lazy">
+        </section>
     </main>
+    <footer class="site-footer">
+        <p><strong>ByteGuard</strong></p>
+        <nav aria-label="Fußnavigation">
+            <a href="seitenuebersicht.html">Seitenübersicht</a>
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutzerklärung</a>
+            <a href="lizenz.html">Softwarelizenz</a>
+            <a href="barrierefreiheit.html">Barrierefreiheitserklärung</a>
+            <a href="medien.html">Mediennachweise</a>
+        </nav>
+    </footer>
 </body>
 </html>

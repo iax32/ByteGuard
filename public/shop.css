@@ -1,0 +1,126 @@
+.shop {
+    width: calc(100% - clamp(2.5rem, 8vw, 6rem));
+    max-width: 82rem;
+    margin-inline: auto;
+    padding-block: clamp(2.75rem, 6vw, 6rem);
+    font-family: Inter, system-ui, sans-serif;
+    line-height: 1.55;
+}
+.shop h1, .shop h2 {
+    margin: 0 0 0.65rem;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+}
+.shop h1 { font-size: clamp(2.3rem, 5vw, 4rem); }
+.shop h2 { font-size: 1.4rem; }
+.shop-intro { max-width: 60ch; font-size: 1.1rem; }
+.shop-intro, .shop-note, .plan-card li { color: #c4cbd0; }
+.shop a { color: #9adefc; }
+.plan-grid, .checkout-grid {
+    display: grid;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+.plan-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); }
+.checkout-grid {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    align-items: start;
+}
+.checkout-grid > .checkout-heading {
+    grid-column: 1 / -1;
+    margin: 0;
+}
+.checkout-grid[hidden] { display: none; }
+.shop-card {
+    border: 1px solid #344049;
+    border-radius: 1.1rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    background: #181A1B;
+}
+.plan-card { display: flex; flex-direction: column; }
+.plan-card form { margin-top: auto; }
+.plan-price { margin: 0.5rem 0 0; font-size: 2.2rem; font-weight: 750; }
+.plan-card ul { margin-block: 0.5rem 1.5rem; padding-left: 1.2rem; }
+.shop-field {
+    display: grid;
+    gap: 0.3rem;
+    margin-bottom: 0.9rem;
+    font-weight: 550;
+}
+.shop-field input, .shop-field select {
+    min-width: 0;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 2.75rem;
+    padding: 0.45rem 0.65rem;
+    border: 1px solid #687983;
+    border-radius: 0.4rem;
+    background: #0e0f0f;
+    color: #fff;
+    font: inherit;
+}
+.shop .shop-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0.55rem 0.85rem;
+    box-sizing: border-box;
+    border: 1px solid #687983;
+    border-radius: 0.4rem;
+    background: transparent;
+    color: #fff;
+    font: inherit;
+    font-weight: 650;
+    text-decoration: none;
+    cursor: pointer;
+}
+.shop .shop-primary { background: #9adefc; color: #0e0f0f; border-color: #9adefc; }
+.shop-button:hover { filter: brightness(0.82); }
+.shop :focus-visible { outline: 2px solid #9adefc; outline-offset: 3px; }
+.shop-contact { border-top: 1px solid #344049; margin-top: 3rem; padding-top: 2rem; }
+.shop-totals { margin-block: 1.25rem; }
+.shop-totals div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; }
+.shop-totals dd { margin: 0; font-weight: 750; }
+.cart-item { margin-bottom: 0.75rem; }
+.cart-line { font-weight: 700; }
+@media (max-width: 48rem) {
+    .checkout-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+.plan-card {
+    position: relative;
+}
+
+.plan-featured {
+    border-color: #70b7d3;
+}
+
+.plan-card h2 {
+    margin-bottom: 0.25rem;
+}
+
+.plan-audience, .plan-unit {
+    margin-block: 0 0.9rem;
+    color: #c4cbd0;
+}
+
+.plan-price span {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #c4cbd0;
+}
+
+.plan-card form {
+    padding-top: 1rem;
+    border-top: 1px solid #344049;
+}
+
+.plan-estimate {
+    margin-block: 1.1rem 0.75rem;
+    font-weight: 700;
+}
+
+.plan-card .shop-button {
+    justify-content: center;
+    width: 100%;
+}

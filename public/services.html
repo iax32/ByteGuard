@@ -3,10 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ByteGuard</title>
+    <title>Leistungen | ByteGuard</title>
     <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
     <header class="page-header">
         <a class="company-name" href="index.html">
             <img class="company-logo" src="assets/images/byteguard-logo.svg" alt="ByteGuard" width="185" height="35">
@@ -14,12 +16,41 @@
         <nav class="site-nav" aria-label="Hauptnavigation">
             <a href="index.html">Übersicht</a>
             <a href="services.html" aria-current="page">Leistungen</a>
+            <a href="preise.html">Preise</a>
             <a href="about.html">Über uns</a>
             <a href="contact.html">Kontakt</a>
+            <a href="warenkorb.html">Warenkorb</a>
         </nav>
     </header>
-    <main>
-        <h1>Leistungen</h1>
+    <main class="content-page" id="main">
+        <h1>Schutz für Windows-Spiele</h1>
+        <p class="page-lead">ByteGuard prüft das Spiel auf dem PC. Wenn dein Spiel einen Server nutzt, kann er Aktionen der Spieler zusätzlich prüfen.</p>
+        <div class="content-grid">
+            <section class="content-card">
+                <h2>Windows-Client</h2>
+                <p>Schutz auf Kernel-Ebene und Prüfungen auf unerwartete Änderungen am Spielclient.</p>
+            </section>
+            <section class="content-card">
+                <h2>Spielserver</h2>
+                <p>Der Spielserver kann Aktionen mit seinen Regeln vergleichen. So kann er zum Beispiel prüfen, ob eine Bewegung im Spiel möglich ist.</p>
+            </section>
+            <section class="content-card">
+                <h2>Engine-Integration</h2>
+                <p>ByteGuard ist für Unreal Engine, Unity, Godot und GameMaker vorgesehen. Für eine eigene Engine kannst du uns über die Kontaktseite erreichen.</p>
+            </section>
+        </div>
+        <p class="page-actions"><a class="page-button" href="preise.html">Pakete vergleichen</a><a href="contact.html">Eigene Integration anfragen</a></p>
     </main>
+    <footer class="site-footer">
+        <p><strong>ByteGuard</strong></p>
+        <nav aria-label="Fußnavigation">
+            <a href="seitenuebersicht.html">Seitenübersicht</a>
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutzerklärung</a>
+            <a href="lizenz.html">Softwarelizenz</a>
+            <a href="barrierefreiheit.html">Barrierefreiheitserklärung</a>
+            <a href="medien.html">Mediennachweise</a>
+        </nav>
+    </footer>
 </body>
 </html>

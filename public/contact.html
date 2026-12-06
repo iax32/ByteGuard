@@ -3,10 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ByteGuard</title>
+    <title>Kontakt | ByteGuard</title>
     <link rel="stylesheet" href="navigation.css">
+    <script src="contact.js" defer></script>
+    <link rel="stylesheet" href="site.css">
 </head>
 <body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
     <header class="page-header">
         <a class="company-name" href="index.html">
             <img class="company-logo" src="assets/images/byteguard-logo.svg" alt="ByteGuard" width="185" height="35">
@@ -14,12 +17,48 @@
         <nav class="site-nav" aria-label="Hauptnavigation">
             <a href="index.html">Übersicht</a>
             <a href="services.html">Leistungen</a>
+            <a href="preise.html">Preise</a>
             <a href="about.html">Über uns</a>
             <a href="contact.html" aria-current="page">Kontakt</a>
+            <a href="warenkorb.html">Warenkorb</a>
         </nav>
     </header>
-    <main>
+    <main class="content-page" id="main">
         <h1>Kontakt</h1>
+        <p class="page-lead">Welche Engine nutzt dein Spiel? Schreib kurz dazu, wobei du Hilfe brauchst.</p>
+        <form class="content-card contact-form" id="contact-form">
+            <p>Alle Felder sind Pflichtfelder. Deine Eingaben werden nicht versendet.</p>
+            <fieldset disabled>
+                <label for="contact-studio">Studio</label>
+                <input id="contact-studio" autocomplete="organization" required maxlength="100">
+                <label for="contact-engine">Game Engine</label>
+                <select id="contact-engine" required>
+                    <option value="">Bitte auswählen</option>
+                    <option>Unreal Engine</option>
+                    <option>Unity</option>
+                    <option>Godot</option>
+                    <option>GameMaker</option>
+                    <option>Eigene Engine</option>
+                </select>
+                <label for="contact-message">Nachricht</label>
+                <textarea id="contact-message" rows="5" required maxlength="2000"></textarea>
+                <button class="page-button" type="submit">Eingaben prüfen</button>
+            </fieldset>
+            <p id="contact-status" role="status"></p>
+        </form>
+        <p>Kontaktadresse für das Shop-Beispiel: kontakt@byteguard.at.</p>
+        <noscript><p>Das Kontaktformular benötigt JavaScript.</p></noscript>
     </main>
+    <footer class="site-footer">
+        <p><strong>ByteGuard</strong></p>
+        <nav aria-label="Fußnavigation">
+            <a href="seitenuebersicht.html">Seitenübersicht</a>
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutzerklärung</a>
+            <a href="lizenz.html">Softwarelizenz</a>
+            <a href="barrierefreiheit.html">Barrierefreiheitserklärung</a>
+            <a href="medien.html">Mediennachweise</a>
+        </nav>
+    </footer>
 </body>
 </html>

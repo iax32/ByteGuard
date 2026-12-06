@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warenkorb | ByteGuard</title>
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="stylesheet" href="shop.css">
+    <script src="shop.js" defer></script>
+    <link rel="stylesheet" href="site.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Zum Inhalt springen</a>
+    <header class="page-header">
+        <a class="company-name" href="index.html">
+            <img class="company-logo" src="assets/images/byteguard-logo.svg" alt="ByteGuard" width="185" height="35">
+        </a>
+        <nav class="site-nav" aria-label="Hauptnavigation">
+            <a href="index.html">Übersicht</a>
+            <a href="services.html">Leistungen</a>
+            <a href="preise.html">Preise</a>
+            <a href="about.html">Über uns</a>
+            <a href="contact.html">Kontakt</a>
+            <a href="warenkorb.html" aria-current="page">Warenkorb</a>
+        </nav>
+    </header>
+    <main class="shop" id="main">
+        <h1>Warenkorb</h1>
+        <p class="shop-intro">Prüfe deine Auswahl und die Gesamtsumme.</p>
+        <noscript><p>Für den Warenkorb wird JavaScript benötigt.</p></noscript>
+        <p id="shop-status" role="status"></p>
+        <div class="checkout-grid" id="checkout" hidden>
+            <h2 id="selection-title" class="checkout-heading">Deine Auswahl</h2>
+            <section aria-labelledby="selection-title">
+                <div id="cart-items"></div>
+            </section>
+            <section class="shop-card checkout-summary" aria-labelledby="summary-title">
+                <h2 id="summary-title">Zusammenfassung</h2>
+                <dl class="shop-totals" id="cart-totals" aria-live="polite"></dl>
+                <form id="trial-order">
+                    <p class="shop-note">Es wird keine Zahlung ausgelöst.</p>
+                    <p><a href="lizenz.html">Lizenzbedingungen</a> und <a href="datenschutz.html">Datenschutzerklärung</a></p>
+                    <button class="shop-button shop-primary" type="submit">Auswahl bestätigen</button>
+                </form>
+            </section>
+        </div>
+        <p><a class="shop-button" href="preise.html">Zur Paketauswahl</a></p>
+    </main>
+    <footer class="site-footer">
+        <p><strong>ByteGuard</strong></p>
+        <nav aria-label="Fußnavigation">
+            <a href="seitenuebersicht.html">Seitenübersicht</a>
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutzerklärung</a>
+            <a href="lizenz.html">Softwarelizenz</a>
+            <a href="barrierefreiheit.html">Barrierefreiheitserklärung</a>
+            <a href="medien.html">Mediennachweise</a>
+        </nav>
+    </footer>
+</body>
+</html>

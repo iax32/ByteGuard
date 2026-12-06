@@ -9,10 +9,18 @@
     font-family: Inter, system-ui, sans-serif;
 }
 
+.hero-logo {
+    display: block;
+    width: 13.5rem;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 1.25rem;
+}
+
 .hero h1 {
-    max-width: 13ch;
+    max-width: 19ch;
     margin: 0;
-    font-size: clamp(2.4rem, 4.4vw, 4.4rem);
+    font-size: clamp(1.9rem, 3.2vw, 3rem);
     line-height: 1.05;
     letter-spacing: -0.045em;
 }
@@ -58,24 +66,6 @@
     outline-offset: 4px;
 }
 
-.hero-art {
-    position: relative;
-    isolation: isolate;
-}
-
-.hero-art::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    inset: -2.75rem -1rem -3.25rem;
-    pointer-events: none;
-    background:
-        radial-gradient(ellipse 32% 38% at 29% 93%, rgb(91 77 179 / 48%), transparent 100%),
-        radial-gradient(ellipse 39% 31% at 63% 7%, rgb(64 83 180 / 32%), transparent 100%),
-        radial-gradient(ellipse 23% 33% at 93% 61%, rgb(42 126 165 / 24%), transparent 100%);
-    filter: blur(1.65rem);
-}
-
 .hero-image {
     display: block;
     width: 100%;
@@ -89,73 +79,100 @@
     }
 }
 
-.studio-strip {
+.home-section {
+    width: calc(100% - clamp(2.5rem, 8vw, 6rem));
     max-width: 82rem;
     margin-inline: auto;
-    padding: 3rem clamp(1.25rem, 4vw, 3rem) 5rem;
-    text-align: center;
+    padding-block: clamp(3.75rem, 8vw, 7rem) clamp(2.5rem, 6vw, 5rem);
+    border-top: 1px solid #344049;
     font-family: Inter, system-ui, sans-serif;
 }
 
-.studio-strip h2 {
+.home-section h2 {
+    margin: 0 0 1.5rem;
+    font-size: clamp(1.75rem, 3.2vw, 2.75rem);
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+}
+
+.capability-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 1rem;
+}
+
+.capability {
+    padding: 1.65rem 1.5rem;
+    border-radius: 1.125rem;
+    background: #181A1B;
+}
+
+.capability-icon {
+    display: block;
+    width: 2rem;
+    height: 2rem;
+    margin-bottom: 1rem;
+    color: #fff;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.capability h3 {
+    margin: 0 0 0.65rem;
+    font-size: 1.1rem;
+}
+
+.capability p,
+.offer-copy p {
     margin: 0;
-    font-size: 1.25rem;
-}
-
-.studio-strip p {
-    margin: 0.4rem 0 1.75rem;
     color: #c4cbd0;
+    line-height: 1.65;
 }
 
-.studio-list {
+.studio-offer {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: center;
+    gap: clamp(1.75rem, 5vw, 5rem);
+}
+
+.offer-copy .hero-link {
+    margin-top: 1.5rem;
+}
+
+@media (max-width: 48rem) {
+    .studio-offer {
+        grid-template-columns: 1fr;
+    }
+}
+
+.engine-list {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    align-items: center;
-    gap: 2rem clamp(2rem, 5vw, 5rem);
+    gap: 1.25rem clamp(1.5rem, 5vw, 4rem);
+    margin: 2rem 0 0;
     padding: 0;
-    margin: 0;
     list-style: none;
-    color: #fff;
-    font-size: clamp(1.25rem, 2.5vw, 2rem);
-    font-weight: 800;
 }
 
-.studio-pixel {
-    font-family: monospace;
-    letter-spacing: 0.08em;
+.engine-list li {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-weight: 650;
 }
 
-.studio-nord {
-    font-weight: 500;
-    letter-spacing: -0.035em;
+.engine-list img {
+    display: block;
+    object-fit: contain;
 }
 
-.studio-null {
-    font-weight: 900;
-    letter-spacing: 0.04em;
-}
-
-.studio-match {
-    font-style: italic;
-}
-
-
-.studio-circuit {
-    font-weight: 500;
-    letter-spacing: 0.025em;
-}
-
-.studio-kanten {
-    font-weight: 900;
-    letter-spacing: -0.035em;
-}
-
-.studio-rift {
-    font-family: monospace;
-}
-
-.studio-level {
-    font-style: italic;
-    letter-spacing: 0.045em;
+.engine-list img[src$="/gamemaker.svg"],
+.engine-list img[src$="/unity.svg"],
+.engine-list img[src$="/unrealengine.svg"] {
+    filter: invert(1);
 }
