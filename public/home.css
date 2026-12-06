@@ -1,0 +1,161 @@
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.4fr);
+    align-items: center;
+    gap: clamp(2rem, 5vw, 5rem);
+    max-width: 82rem;
+    margin-inline: auto;
+    padding: clamp(3rem, 7vw, 7rem) clamp(1.25rem, 4vw, 3rem);
+    font-family: Inter, system-ui, sans-serif;
+}
+
+.hero h1 {
+    max-width: 13ch;
+    margin: 0;
+    font-size: clamp(2.4rem, 4.4vw, 4.4rem);
+    line-height: 1.05;
+    letter-spacing: -0.045em;
+}
+
+.hero p {
+    max-width: 42ch;
+    margin: 1.5rem 0 0;
+    color: #c4cbd0;
+    line-height: 1.65;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+}
+
+.hero-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding-inline: 1rem;
+    border: 1px solid #687983;
+    border-radius: 0.4rem;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.hero-link-primary {
+    border-color: #9adefc;
+    background: #9adefc;
+    color: #0e0f0f;
+}
+
+.hero-link:hover {
+    filter: brightness(0.82);
+}
+
+.hero-link:focus-visible {
+    outline: 2px solid #9adefc;
+    outline-offset: 4px;
+}
+
+.hero-art {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero-art::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -2.75rem -1rem -3.25rem;
+    pointer-events: none;
+    background:
+        radial-gradient(ellipse 32% 38% at 29% 93%, rgb(91 77 179 / 48%), transparent 100%),
+        radial-gradient(ellipse 39% 31% at 63% 7%, rgb(64 83 180 / 32%), transparent 100%),
+        radial-gradient(ellipse 23% 33% at 93% 61%, rgb(42 126 165 / 24%), transparent 100%);
+    filter: blur(1.65rem);
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 1rem;
+}
+
+@media (max-width: 48rem) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+}
+
+.studio-strip {
+    max-width: 82rem;
+    margin-inline: auto;
+    padding: 3rem clamp(1.25rem, 4vw, 3rem) 5rem;
+    text-align: center;
+    font-family: Inter, system-ui, sans-serif;
+}
+
+.studio-strip h2 {
+    margin: 0;
+    font-size: 1.25rem;
+}
+
+.studio-strip p {
+    margin: 0.4rem 0 1.75rem;
+    color: #c4cbd0;
+}
+
+.studio-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem clamp(2rem, 5vw, 5rem);
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    color: #fff;
+    font-size: clamp(1.25rem, 2.5vw, 2rem);
+    font-weight: 800;
+}
+
+.studio-pixel {
+    font-family: monospace;
+    letter-spacing: 0.08em;
+}
+
+.studio-nord {
+    font-weight: 500;
+    letter-spacing: -0.035em;
+}
+
+.studio-null {
+    font-weight: 900;
+    letter-spacing: 0.04em;
+}
+
+.studio-match {
+    font-style: italic;
+}
+
+
+.studio-circuit {
+    font-weight: 500;
+    letter-spacing: 0.025em;
+}
+
+.studio-kanten {
+    font-weight: 900;
+    letter-spacing: -0.035em;
+}
+
+.studio-rift {
+    font-family: monospace;
+}
+
+.studio-level {
+    font-style: italic;
+    letter-spacing: 0.045em;
+}
