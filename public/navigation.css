@@ -7,6 +7,9 @@
 
 body {
     margin: 0;
+    background-color: #0E0F0F;
+    color: #fff;
+    color-scheme: dark;
     font-family: system-ui, sans-serif;
 }
 
@@ -19,7 +22,7 @@ body {
     padding: 0.5rem 1.25rem;
     box-sizing: border-box;
     font-family: Inter, system-ui, sans-serif;
-    background: #17181d;
+    background: #0D0E0F;
     color: #fff;
 }
 
