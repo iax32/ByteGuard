@@ -29,8 +29,11 @@
         <form class="content-card contact-form" id="contact-form">
             <p>Alle Felder sind Pflichtfelder. Deine Eingaben werden nicht versendet.</p>
             <fieldset disabled>
+                <legend>Angaben zur Anfrage</legend>
                 <label for="contact-studio">Studio</label>
                 <input id="contact-studio" autocomplete="organization" required maxlength="100">
+                <label for="contact-email">E-Mail</label>
+                <input id="contact-email" type="email" autocomplete="email" required maxlength="120">
                 <label for="contact-engine">Game Engine</label>
                 <select id="contact-engine" required>
                     <option value="">Bitte auswählen</option>
@@ -46,7 +49,7 @@
             </fieldset>
             <p id="contact-status" role="status"></p>
         </form>
-        <p>Kontaktadresse für das Shop-Beispiel: kontakt@byteguard.at.</p>
+        <p>Kontakt für das Shop-Beispiel: kontakt@byteguard.at, Telefon +43 1 000 00 00 (Musterangaben). Weitere Angaben stehen im <a href="impressum.html">Impressum</a>.</p>
         <noscript><p>Das Kontaktformular benötigt JavaScript.</p></noscript>
     </main>
     <footer class="site-footer">

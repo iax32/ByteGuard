@@ -1,0 +1,35 @@
+ByteGuard - Markenrecherche
+Stand: 6. Dezember 2026
+
+Geprüfter Name und Angebot
+BYTEGUARD für herunterladbare Anti-Cheat-Software (Nizza-Klasse 9) und Softwareentwicklung und -anpassung (Klasse 42).
+
+Geprüfte offizielle Markenregister
+- Österreichisches Patentamt (see.ip):
+  Gesucht wurde nach BYTEGUARD, BYTE GUARD und BYTE-GUARD, jeweils ohne Klassenfilter. Alle drei Abfragen lieferten 0 Treffer (einschließlich Marken mit Schutzwirkung in Österreich).
+  https://seeip.patentamt.at/
+- EUIPO eSearch plus (Unionsmarken in der EU):
+  Gesucht wurde nach ByteGuard, Byte Guard, Byte-Guard sowie mit Platzhaltern (*Byte*Guard*). Alle Abfragen lieferten 0 Treffer bei Marken und Anmeldungen.
+  https://euipo.europa.eu/eSearch/
+- WIPO Madrid Monitor (Internationale Markenregistrierungen):
+  Gesucht wurde nach ByteGuard, "Byte Guard", "Byte-Guard" und *Byte*Guard*. Alle Abfragen lieferten 0 Treffer (weder aktive, anhängige noch inaktive Einträge).
+  https://www3.wipo.int/madrid/monitor/en/
+- TMview:
+  Die Abfrage konnte wegen eines Ladefehlers bzw. einer Bot-Prüfung nicht ausgewertet werden. Die relevanten Register für Österreich und die EU wurden stattdessen direkt über see.ip, EUIPO eSearch plus und Madrid Monitor geprüft.
+  https://www.tmdn.org/tmview/
+
+Weitere Treffer aus der Webrecherche und Abgrenzung
+- Im spanischen Handelsregisterblatt steht BYTEGUARD S.L. mit IT-Programmierung als Haupttätigkeit. Das ist ein Firmenname in einem benachbarten Bereich; eine eingetragene Unions- oder IR-Marke liegt dazu laut EUIPO und Madrid Monitor nicht vor.
+  https://www.boe.es/borme/dias/2024/10/10/pdfs/BORME-A-2024-196-06.pdf#page=2
+- Vigilant Bytes LLC verwendet ByteGuard für Software zur Vorbereitung auf SOC-2-Audits. Ein eingetragener Markenschutz für Österreich oder die EU ist in den geprüften Registern nicht vorhanden.
+  https://www.vigilantbytes.com/terms/
+- byteguard.io ist als Website eines anderen Sicherheitssoftware-Angebots in Gebrauch. Für den Beispiel-Webshop wird daher die österreichische Musterdomain byteguard.at verwendet.
+  https://byteguard.io/
+- Eine frühere US-Anmeldung BYTEGUARD für Verschlüsselungssoftware (Seriennummer 75512343, Klasse 9) wird seit November 1999 als aufgegeben geführt und entfaltet keinen Schutz in Österreich oder der EU.
+  https://trademarks.justia.com/755/12/byteguard-75512343.html
+
+Weitere Markenformen
+Die Bildmarke zeigt 0xB7 als acht rechteckige Felder (Klasse 9). Die Klangmarke besteht aus drei kurzen, aufsteigenden Sinustönen (Klasse 9). Beide Entwürfe wurden eigens für das Projekt erstellt. Eine reine Namenssuche erfasst keine grafischen oder klanglichen Ähnlichkeiten; vor einer realen Anmeldung wäre dafür zusätzlich eine gezielte Bild- und Klangrecherche erforderlich.
+
+Ergebnis
+In den maßgeblichen offiziellen Registern für Österreich und die EU (see.ip, EUIPO eSearch plus, WIPO Madrid Monitor) wurden für die geprüften Schreibweisen von ByteGuard 0 Marken gefunden. Da außerhalb dieser Register gleichnamige Angebote im Softwarebereich existieren und keine phonetische, grafische oder akustische Profirecherche durchgeführt wurde, stellt diese Recherche keine rechtliche Freigabe für eine reale kommerzielle Anmeldung dar, dokumentiert aber den aktuellen Prüfstand für das Webshop-Projekt.

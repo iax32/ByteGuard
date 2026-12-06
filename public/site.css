@@ -115,6 +115,13 @@
     border: 0;
 }
 
+.contact-form legend {
+    padding: 0;
+    margin-bottom: 0.75rem;
+    font-weight: 650;
+    color: #fff;
+}
+
 .contact-form input, .contact-form select, .contact-form textarea {
     min-height: 2.75rem;
     padding: 0.45rem 0.65rem;
@@ -128,6 +135,10 @@
 
 .contact-form button {
     justify-self: start;
+}
+
+.contact-form [aria-invalid="true"] {
+    border-color: #ff9e9e;
 }
 
 .content-page :focus-visible, .site-footer :focus-visible, .skip-link:focus-visible {
@@ -153,6 +164,12 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem 1.1rem;
+}
+
+.site-footer a[aria-current="page"] {
+    color: #fff;
+    font-weight: 650;
+    text-decoration-thickness: 2px;
 }
 
 .content-page > .content-card + .content-card {

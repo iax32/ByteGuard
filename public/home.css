@@ -62,8 +62,8 @@
 }
 
 .hero-link:focus-visible {
-    outline: 2px solid #9adefc;
-    outline-offset: 4px;
+    outline: 2px solid #c9c4ff;
+    outline-offset: 3px;
 }
 
 .hero-image {
@@ -164,15 +164,4 @@
     align-items: center;
     gap: 0.65rem;
     font-weight: 650;
-}
-
-.engine-list img {
-    display: block;
-    object-fit: contain;
-}
-
-.engine-list img[src$="/gamemaker.svg"],
-.engine-list img[src$="/unity.svg"],
-.engine-list img[src$="/unrealengine.svg"] {
-    filter: invert(1);
 }

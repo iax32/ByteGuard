@@ -76,7 +76,7 @@
 }
 .shop .shop-primary { background: #9adefc; color: #0e0f0f; border-color: #9adefc; }
 .shop-button:hover { filter: brightness(0.82); }
-.shop :focus-visible { outline: 2px solid #9adefc; outline-offset: 3px; }
+.shop :focus-visible { outline: 2px solid #c9c4ff; outline-offset: 3px; }
 .shop-contact { border-top: 1px solid #344049; margin-top: 3rem; padding-top: 2rem; }
 .shop-totals { margin-block: 1.25rem; }
 .shop-totals div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.25rem 1rem; }
