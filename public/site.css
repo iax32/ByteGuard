@@ -185,3 +185,146 @@
 .brand-audio {
     width: min(100%, 22rem);
 }
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+}
+
+.footer-cookie-btn {
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #9adefc;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.footer-cookie-btn:focus-visible {
+    outline: 2px solid #c9c4ff;
+    outline-offset: 3px;
+}
+
+.cookie-dialog {
+    width: min(calc(100% - 2rem), 34rem);
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: clamp(1.25rem, 4vw, 1.75rem);
+    border: 1px solid #344049;
+    border-radius: 1rem;
+    background: #181a1b;
+    color: #fff;
+    font-family: Inter, system-ui, sans-serif;
+    line-height: 1.6;
+}
+
+.cookie-dialog::backdrop {
+    background: rgb(0 0 0 / 68%);
+}
+
+.cookie-dialog h2 {
+    margin: 0 0 0.65rem;
+    font-size: 1.25rem;
+    line-height: 1.25;
+}
+
+.cookie-dialog p {
+    margin: 0 0 0.9rem;
+    color: #c4cbd0;
+}
+
+.cookie-dialog a {
+    color: #9adefc;
+}
+
+.cookie-dialog .cookie-current {
+    color: #fff;
+    font-weight: 600;
+}
+
+.cookie-options {
+    display: grid;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+    padding: 0.85rem;
+    border: 1px solid #344049;
+    border-radius: 0.65rem;
+    background: #0e0f0f;
+}
+
+.cookie-options[hidden] {
+    display: none;
+}
+
+.cookie-option {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    min-height: 2.75rem;
+    color: #c4cbd0;
+    cursor: pointer;
+}
+
+.cookie-option input {
+    width: 1.2rem;
+    height: 1.2rem;
+    margin-top: 0.2rem;
+    flex-shrink: 0;
+    accent-color: #9adefc;
+}
+
+.cookie-option strong {
+    color: #fff;
+}
+
+.cookie-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.cookie-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.45rem 1rem;
+    border-radius: 0.4rem;
+    font: inherit;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+.cookie-btn[hidden] {
+    display: none;
+}
+
+.cookie-btn-equal {
+    border: 1px solid #9adefc;
+    background: #9adefc;
+    color: #0e0f0f;
+}
+
+.cookie-btn-secondary {
+    border: 1px solid #687983;
+    background: #0e0f0f;
+    color: #fff;
+}
+
+.cookie-btn:hover {
+    filter: brightness(0.85);
+}
+
+.cookie-dialog :focus-visible {
+    outline: 2px solid #c9c4ff;
+    outline-offset: 3px;
+}
