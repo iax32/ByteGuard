@@ -39,11 +39,11 @@ form.addEventListener('submit', event => {
 
     if (firstInvalid) {
         if (missing.length && invalidEmail) {
-            status.textContent = `Bitte fülle alle Pflichtfelder aus (fehlt: ${missing.join(', ')}) und gib eine gültige E-Mail-Adresse ein.`;
+            status.textContent = `Bitte fülle alle Pflichtfelder aus (fehlt: ${missing.join(', ')}) und gib eine gültige E-Mail-Adresse ein (z. B. name@beispiel.at).`;
         } else if (missing.length) {
             status.textContent = `Bitte fülle alle Pflichtfelder aus (fehlt: ${missing.join(', ')}).`;
         } else {
-            status.textContent = 'Bitte gib eine gültige E-Mail-Adresse ein.';
+            status.textContent = 'Bitte gib eine gültige E-Mail-Adresse ein (z. B. name@beispiel.at).';
         }
         firstInvalid.focus();
         return;
